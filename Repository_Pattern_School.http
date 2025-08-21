@@ -1,0 +1,6 @@
+@Repository_Pattern_School_HostAddress = http://localhost:5135
+
+GET {{Repository_Pattern_School_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
